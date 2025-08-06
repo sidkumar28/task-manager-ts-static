@@ -1,0 +1,17 @@
+{
+  "name": "js-to-ts-conversion",
+  "version": "1.0.0",
+  "description": "JavaScript to TypeScript conversion example",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "dev": "tsc --watch",
+    "web": "npm run build && npx http-server public -p 3000 -o"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "http-server": "^14.1.1"
+  }
+}
